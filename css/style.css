@@ -1,0 +1,220 @@
+:root{
+	--color-App:rgba(30,144,255,1);
+	--font-App:"comic sans ms",verdana, sans-serif;
+	--font-App2:'forte', verdana, sans-serif;
+
+
+}
+body{
+	margin: 0px;
+	padding: 0px;
+	border: 0;
+	font-family: var(--font-App);
+	font-size: 12pt;
+}
+a, a:hover, a:visited{
+	text-decoration: none;
+	cursor: pointer;
+}
+.hide{
+	display: none;
+}
+/*********gestion du menu*************/
+#app_menu{
+	position: fixed;
+	width: 250px;
+	height: 100%;
+	color: white;
+	background-color: var(--color-App);
+	padding: 20px 0px;
+	z-index: 10000;
+}
+#app_menu #profil{
+	text-align: center;
+	padding-bottom: 20px;
+
+}
+#app_menu #profil a{
+	margin: 10px;
+
+}
+#app_menu #profil  a  i{
+   color: white;
+   font-size: 20pt;	
+}
+#app_menu #profil a:hover i{
+transform: scale(1.2);
+transition: all 0.5 ease-in-out;	
+}
+
+#app_menu #menu a{
+display: block;
+vertical-align: middle;
+color: white;
+padding: 10px 5px;	
+}
+#app_menu #menu a i{
+	font-size: 20pt;
+	width: 40px;
+}
+#app_menu #menu a:hover{
+	color: black;
+	background-color: white;
+	transition: all 0.5s ease-in-out;
+}
+#app_menu #menu a:hover i {
+	transform: scale(1.2) rotate(-20deg);
+	transition: all 0.5s ease-in-out;
+}
+
+
+
+/*gestion du contaier*/
+#app_container{
+	margin: 0px 0px 0px 250px;
+/*gestion des notification*/
+}
+#app_notify{
+	position: relative;
+	padding: 10px 10px;
+	color: white;
+	background-color: black;
+	text-align: right;
+}
+#app_notify i{
+	color: white;
+	font-size: 20pt;
+	cursor: pointer;
+}
+#app_notify #hide_menu{
+	position: absolute;
+	left: 10px;
+	top: 10px; 
+}
+#app_notify a sup{
+	position: relative;
+	left: -10px;
+	top: -10px; 
+	color: white;
+	border-radius:20px;
+	background-color: red;
+	font-weight: bold;
+	padding: 1px 14px;
+	font-size: 8pt;
+	
+}
+
+/*gestion des modules*/
+#app_module{
+	margin: 0px;
+	padding: 20px 15px;
+}
+#title_module{
+	font-size: 16pt;
+	font-weight: bold;
+	margin:10px 0px 40px 0px;
+}
+
+#menu_module{
+	text-align: right;
+	margin:20px 0px 40px 0px;
+}
+
+#menu_module a{
+	padding: 10px 10px;
+	color: white;
+	background-color: var(--color-App);
+	margin: 5px 5px;
+	font-size: 9pt;
+	white-space: nowrap;/*permet de ne pas couper les boutons */
+}
+
+form{
+	position: relative;
+	width: 70%;
+	min-width:200px;
+	margin: 10px auto;
+}
+form fieldset{
+	border: none;
+	border-top: 3px solid black;
+
+}
+form fieldset legend{
+	font-style: italic;
+}
+form fieldset .field label{
+	position: relative;
+	left: 10px;
+	font-weight: bold;
+}
+
+form fieldset .field input,
+form fieldset .field select,
+form fieldset .field textarea
+{
+	width: 100%;
+	height: 35px;
+	padding-left: 10px;
+	margin: 5px 0px;
+	font-size: 13pt;
+	border: none;
+	border-bottom: 2px solid  black;
+	background-color: transparent;
+	color: rgba(0, 0, 0, 0.6);
+}
+
+form .button {
+	text-align: right;
+}
+
+form .button input{
+	padding: 10px 8px;
+	color: white;
+	background-color: var(--color-App);
+	margin: 5px 0px;
+	font-size: 12pt;
+	font-weight: bold;
+	white-space: nowrap;
+	border: none;
+	cursor: pointer;
+}
+#elements{
+	overflow-y: auto;
+	position: relative;
+	width: 90%;
+	margin: 0px auto;
+}
+table{
+	width: 100%;
+	min-width: 400px;
+}
+table th{
+	color: white;
+	background-color: black;
+}
+table td{
+	text-align: center;
+}
+table  .options .update{
+	color: darkgreen;
+}
+table  .options .delete{
+	color: darkred;
+}
+
+/*gestion du footer*/
+#app_footer{
+	position: fixed;
+	left: 0px;
+	bottom: 0px;
+	width: 98%;
+	margin: 0px;
+	padding: 15px;
+	text-align: right;
+	font-style: italic;
+	font-size: 10pt;
+	color: white;
+	background-color:rgba(0,0,0,0.4);
+}
+
